@@ -2,9 +2,9 @@
 
 ## 范围 / Scope
 
-2026-12-15 检索 X，使用 `"GPT-6.3"`、`"Astra" "6.3" filter:videos`、`"GPT-6.3" (build OR built OR made) filter:videos` 以及游戏、着色器、空间等关键词组合。筛选具体作品，排除广告、纯观点、工具清单和明显重复转载。25 条来自 23 个不同账号；同一作者的不同作品分别收录。
+2026-12-15 检索 X，使用 `"GPT-6.3"`、`"Astra" "6.3" filter:videos`、`"GPT-6.3" (build OR built OR made) filter:videos` 以及游戏、着色器、空间等关键词组合。筛选具体作品，排除广告、纯观点、工具清单和明显重复转载。首版25条来自23个不同账号；本次扩充为38个视频案例；同一作者的不同作品分别收录。
 
-X was searched on 2026-12-15 with the queries above and combinations related to games, shaders, and space. Selection favors concrete projects and excludes advertisements, opinion-only posts, tool lists, and obvious repost duplicates. There are 25 entries from 23 accounts; distinct projects by the same creator are separate entries.
+X was searched on 2026-12-15 with the queries above and combinations related to games, shaders, and space. Selection favors concrete projects and excludes advertisements, opinion-only posts, tool lists, and obvious repost duplicates. The first edition contained 25 entries from 23 accounts; this revision expands to 38 video showcases; distinct projects by the same creator are separate entries.
 
 ## 核实层级 / Verification level
 
@@ -27,3 +27,9 @@ X was searched on 2026-12-15 with the queries above and combinations related to 
 ## 版权 / Attribution
 
 所有视频与原帖文本归各自作者所有。仓库仅作索引与评论，不为原作品授予新许可。 / Original posts and videos belong to their respective creators. This repository indexes and comments on them and does not grant a new license to their work.
+
+## 本次更新 / Revision
+
+新增 `min_faves:2000 filter:videos` 搜索，补充13个案例。按采集时点赞数、转发数排序，README提供总榜和分类榜。以系统已配置代理下载媒体后，使用 FFmpeg 制作约5秒、8fps、400像素宽的无声GIF，保存在 previews/。旧版下载失败说明仅代表首次尝试；本版已成功生成全部38个动态预览。视频理解类预览不含完整推理过程，请查原帖核对。
+
+A minimum-2,000-like video search added 13 entries. Rankings use captured likes, then reposts. Media was retrieved through the configured system proxy, and FFmpeg generated approximately five-second, 8-fps, 400-pixel-wide silent GIF previews. The earlier download failure describes the first attempt only; all 38 previews are now available. Audio/video-understanding excerpts omit the full reasoning workflow; consult source posts.
